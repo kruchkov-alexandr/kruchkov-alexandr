@@ -12,15 +12,13 @@ wrong guesses included. Written in Russian.
 - 🌐 Web mirror: [kruchkov-alexandr.github.io/blog](https://kruchkov-alexandr.github.io/blog/) · [RSS](https://kruchkov-alexandr.github.io/blog/index.xml)
 - 🗂 Raw Markdown for parsing and datasets: [kruchkov-alexandr/blog](https://github.com/kruchkov-alexandr/blog/tree/main/content/posts) (CC BY 4.0)
 
-#### Latest posts
+#### Most popular posts
 
-<!-- LATEST-POSTS:START -->
-- 2026-11-27 · [Выскажу непопулярное мнение.](https://kruchkov-alexandr.github.io/blog/posts/2026/11-27-427/)
-- 2026-11-27 · [Какое время, такие и награды.](https://kruchkov-alexandr.github.io/blog/posts/2026/11-27-426/)
-- 2026-11-24 · [Искренне желаю краха продуктам, которые выпускают откровенный шлак.](https://kruchkov-alexandr.github.io/blog/posts/2026/11-24-425/)
-- 2026-11-23 · [Однажды мы включили audit log в проде на Aurora MySQL.](https://kruchkov-alexandr.github.io/blog/posts/2026/11-23-424/)
-- 2026-11-20 · [Рынок IT в 2026 би лайк](https://kruchkov-alexandr.github.io/blog/posts/2026/11-20-422/)
-<!-- LATEST-POSTS:END -->
+- [С появлением нейронок все стали слишком умными](https://kruchkov-alexandr.github.io/blog/posts/2026/08-28-375/) · 101 reactions
+- [На работе защита везде и всюду](https://kruchkov-alexandr.github.io/blog/posts/2025/12-26-268/) · 89 reactions
+- [В 16.37 упала интеграция со Slack](https://kruchkov-alexandr.github.io/blog/posts/2026/05-14-330/) · 78 reactions
+- [Какие интересные письма порой приходят](https://kruchkov-alexandr.github.io/blog/posts/2026/03-03-298/) · 73 reactions
+- [С появлением нейросетей многие профильные телеграм-чаты почти затихли](https://kruchkov-alexandr.github.io/blog/posts/2026/10-13-397/) · 70 reactions
 
 ### 🛠 Tech
 
