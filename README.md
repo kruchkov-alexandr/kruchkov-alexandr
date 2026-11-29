@@ -1,9 +1,11 @@
 ## Hi, I'm Alexander 👋
 
-DevOps / SRE engineer based in Serbia. I keep production boring: Kubernetes on AWS and Azure,
+DevOps / SRE engineer based in Serbia: 15 years in IT, 7+ in DevOps / SRE. I keep production boring: Kubernetes on AWS and Azure,
 infrastructure as code, observability and security, and I write about everything that breaks along the way.
 
 🏅 **AWS Community Builder** (2026), representing Serbia.
+
+Worked in banking and payments, wealth tech, SaaS for managed service providers and e-commerce.
 
 ### ✍️ Make. Build. Break. Reflect.
 
@@ -25,13 +27,21 @@ wrong guesses included. Written in Russian.
 ### 🛠 Tech
 
 - **Cloud**: AWS, Azure
-- **Containers**: Kubernetes (EKS, AKS), Docker, Helm, Argo CD
-- **Infrastructure as code**: Terraform, Terragrunt
+- **Containers**: Kubernetes (EKS, AKS), Docker, Helm, Argo CD, Kyverno, KEDA, Velero
+- **Infrastructure as code**: Terraform, Terragrunt, Ansible
 - **CI/CD**: GitHub Actions, GitLab CI
-- **Observability**: Prometheus, VictoriaMetrics, Grafana, Alertmanager, OpenSearch
-- **Databases**: PostgreSQL, MySQL, Redis
+- **Observability**: Prometheus, VictoriaMetrics, Grafana, Alertmanager, OpenSearch, Datadog, New Relic, PagerDuty
+- **Databases**: PostgreSQL (Patroni), MySQL, Redis
 - **Security**: Falco, secret scanning, audit logging
 - **Programming**: Python, Go, Bash
+
+### 📜 Certifications (earned)
+
+- Certified Kubernetes Administrator (CKA), 2020
+- Certified Kubernetes Security Specialist (CKS), 2020
+- AWS Certified DevOps Engineer, 2021
+- Microsoft Certified: Azure DevOps Engineer Expert, 2023
+- Red Hat Certified System Administrator (RHCSA), 2019
 
 ### 🌍 Languages
 
