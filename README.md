@@ -3,6 +3,8 @@
 DevOps / SRE engineer based in Serbia. I keep production boring: Kubernetes on AWS and Azure,
 infrastructure as code, observability and security, and I write about everything that breaks along the way.
 
+🏅 **AWS Community Builder** (2026), representing Serbia.
+
 ### ✍️ Make. Build. Break. Reflect.
 
 My blog about real production troubleshooting, postmortems and opinions on DevOps, cloud and AI tooling,
