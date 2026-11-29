@@ -12,13 +12,13 @@ wrong guesses included. Written in Russian.
 - 🌐 Web mirror: [kruchkov-alexandr.github.io/blog](https://kruchkov-alexandr.github.io/blog/) · [RSS](https://kruchkov-alexandr.github.io/blog/index.xml)
 - 🗂 Raw Markdown for parsing and datasets: [kruchkov-alexandr/blog](https://github.com/kruchkov-alexandr/blog/tree/main/content/posts) (CC BY 4.0)
 
-#### Most popular posts
+#### Most popular technical posts
 
-- [С появлением нейронок все стали слишком умными](https://kruchkov-alexandr.github.io/blog/posts/2026/08-28-375/) · 101 reactions
-- [На работе защита везде и всюду](https://kruchkov-alexandr.github.io/blog/posts/2025/12-26-268/) · 89 reactions
-- [В 16.37 упала интеграция со Slack](https://kruchkov-alexandr.github.io/blog/posts/2026/05-14-330/) · 78 reactions
-- [Какие интересные письма порой приходят](https://kruchkov-alexandr.github.io/blog/posts/2026/03-03-298/) · 73 reactions
-- [С появлением нейросетей многие профильные телеграм-чаты почти затихли](https://kruchkov-alexandr.github.io/blog/posts/2026/10-13-397/) · 70 reactions
+- [Пришёл алерт ранним утром: разбор инцидента](https://kruchkov-alexandr.github.io/blog/posts/2026/04-01-312/) · 64 reactions
+- [Апгрейд кластера Kubernetes: с чего начинать](https://kruchkov-alexandr.github.io/blog/posts/2025/12-05-251/) · 62 reactions
+- [Kubernetes не решает проблемы плохого софта](https://kruchkov-alexandr.github.io/blog/posts/2026/10-05-393/) · 50 reactions
+- [Alertmanager и два сообщения в Slack на каждый алерт](https://kruchkov-alexandr.github.io/blog/posts/2026/04-09-316/) · 48 reactions
+- [Откуда в Kubernetes берутся метрики: kubelet → cAdvisor → CRI](https://kruchkov-alexandr.github.io/blog/posts/2026/05-18-331/) · 47 reactions
 
 ### 🛠 Tech
 
