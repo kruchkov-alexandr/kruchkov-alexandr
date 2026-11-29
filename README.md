@@ -1,6 +1,6 @@
 ## Hi, I'm Alexander 👋
 
-DevOps / SRE engineer based in Serbia: 15 years in IT, 7+ in DevOps / SRE. I keep production boring: Kubernetes on AWS and Azure,
+DevOps / SRE engineer based in Serbia: 7+ years in DevOps / SRE, after 8+ years as a satellite communications engineer. I keep production boring: Kubernetes on AWS and Azure,
 infrastructure as code, observability and security, and I write about everything that breaks along the way.
 
 🏅 **AWS Community Builder** (2026), representing Serbia.
