@@ -47,7 +47,8 @@ wrong guesses included. Written in Russian.
 
 Russian (native) · English (B2) · Serbian (A2) · French (A2) · Korean (A1)
 
-### 📦 Open source
+### 📦 Projects
 
+- [Vixify](https://vixify.app): a tiny webhook relay with retries, a cheap alternative to Hookdeck and Svix. Written in Rust on Cloudflare Workers, D1, KV, R2 and Durable Objects. Free hosted plan.
 - [nocurlbash](https://github.com/kruchkov-alexandr/nocurlbash): why `curl | bash` is dangerous and what to do instead.
 - [blog](https://github.com/kruchkov-alexandr/blog): Telegram channel mirrored to Git and GitHub Pages by a Bot API sync.
